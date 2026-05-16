@@ -2,20 +2,6 @@
 
 Retail Ordering System is a full-stack e-commerce application built for managing pizza orders and inventory. It provides user authentication, product management, shopping cart functionality, order processing, and comprehensive order tracking.
 
-## Project Screenshots
-
-Product Catalog
-![Products](./screenshots/products.png)
-
-Shopping Cart
-![Cart](./screenshots/cart.png)
-
-Order Management
-![Orders](./screenshots/orders.png)
-
-## Project Live Demo
-
-Check out the live project: [Pizza Ordering System](https://your-deployment-url.com)
 
 ## 🛠️ Tech Stack Used:
 
