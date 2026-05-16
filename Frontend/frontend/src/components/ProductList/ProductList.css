@@ -1,0 +1,51 @@
+.layout{
+  display:flex;
+  padding:20px;
+}
+
+.sidebar{
+  width:200px;
+  background:white;
+  padding:15px;
+  height:80vh;
+  border-radius:8px;
+}
+
+.grid{
+  flex:1;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  padding-left:20px;
+}
+
+.card{
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+  transform:scale(1.02);
+  transition:0.2s;
+}
+
+.title{
+  font-weight:bold;
+}
+
+.price{
+  color:green;
+  margin:10px 0;
+}
+
+button{
+  width:100%;
+  padding:8px;
+  background:#fb641b;
+  border:none;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}

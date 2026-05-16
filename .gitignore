@@ -1,0 +1,33 @@
+# Backend
+Backend/ordering/target/
+Backend/ordering/.mvn/
+Backend/ordering/*.jar
+Backend/ordering/*.log
+Backend/ordering/.env
+Backend/ordering/.DS_Store
+
+# Frontend
+Frontend/frontend/node_modules/
+Frontend/frontend/dist/
+Frontend/frontend/.env
+Frontend/frontend/.env.local
+Frontend/frontend/.DS_Store
+Frontend/frontend/npm-debug.log*
+Frontend/frontend/yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.pdb
+
+# Misc
+.env.local
+.env.*.local
